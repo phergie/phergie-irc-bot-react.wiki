@@ -24,7 +24,6 @@ Connecting to an IRC server requires at minimum the hostname of the server and a
 Within the array returned by the Phergie configuration file, there must be a `'connections'` key that references an array of one or more connection instances.
 
 ```php
-<?php
 use Phergie\Irc\Bot\Reaction\Connection;
 return array(
   'connections' => array(
@@ -66,7 +65,6 @@ To install the plugin, open the `composer.json` file created to install the bot 
 Now that the plugin is installed, it needs to be added to the Phergie configuration file. Within the array returned by that file, in addition to the `'connections'` key added in the last section, there must be also a `'plugins'` key that references an array of one or more plugin instances.
 
 ```php
-<?php
 // ...
 return array(
   // ...
@@ -87,8 +85,6 @@ Plugins specified in the array referenced by the configuration file's `'plugins'
 To accomplish this, instead of specifying this plugin in the `'plugins'` key of the configuration file array as shown earlier, specify it within an array referenced by the `'plugins'` key of the desired connection's configuration.
 
 ```php
-<?php
-// ...
 use Phergie\Irc\Bot\React\Connection;
 return array(
   // ...
@@ -126,8 +122,6 @@ By default, Phergie uses [Monolog](http://github.com/Seldaek/monolog) for loggin
 Phergie supports use of any logging library that implements the [PSR-3 standard](http://www.php-fig.org/psr/psr-3/). To use a custom logger, within the array returned by the configuration file, add a `'logger'` key that references the logger instance to use it.
 
 ```php
-<?php
-// ...
 use My\Logger;
 return array(
   // ...
