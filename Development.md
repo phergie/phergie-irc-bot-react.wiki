@@ -92,6 +92,8 @@ The bot is represented by the [`Bot`](https://github.com/phergie/phergie-irc-bot
 * `'converter'` - an object that implements [`ParserConverterInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) and is used convert parsed IRC interaction data into event objects, e.g. [`ParserConverter`](https://github.com/phergie/phergie-irc-event/blob/master/src/ParserConverter.php)
 * `'eventQueue'` - an object that implements [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php) and is used to queue and send events to IRC servers, e.g. [`EventQueue`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php)
 
+Here's an example configuration file that implements overrides of these dependencies:
+
 ```php
 return array(
   'connections' => array(
