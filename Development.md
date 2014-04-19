@@ -8,8 +8,6 @@ values are names of instance methods in the plugin class to handle those
 events.
 
 ```php
-<?php
-
 use Phergie\Irc\Event\EventInterface;
 use Phergie\Irc\Bot\React\EventQueueInterface;
 use Phergie\Irc\Bot\React\PluginInterface;
@@ -67,15 +65,47 @@ original event and implements
 
 ### Custom Events
 
-TODO
+In addition to the core supported events that plugins can send and receive, they can also communicate with each other by sending and receiving custom events. To do this, they must implement [`EventEmitterAwareInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventEmitterAwareInterface.php). Though this is relatively trivial to do, as the interface only contains a single `setEventEmitter()` method, a shortcut to doing so is to extend [`AbstractPlugin`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/AbstractPlugin.php), which provides an implementation of the interface.
+
+Once obtained via `setEventEmitter()`, the event emitter object (which implements [`EventEmitterInterface`](https://github.com/igorw/evenement/blob/master/src/Evenement/EventEmitterInterface.php)) has an `emit()` method that can be used to emit an event that any plugins subscribed to it will receive.
+
+```php
+$eventEmitter->emit('namespace.event.subevent', $parameters);
+```
+
+Event names are specified as strings. They are conventionally namespaced to avoid naming collisions with other plugins, with name segments delimited using periods.
+
+`$parameters` is an array of parameter values received by event handler methods of subscribed plugins. In order for core logic that supports [[connection-specific plugins|Usage#connection-specific-plugins]] to work, one of these parameter values must associate the emitted event with a connection. Supported values include a connection object (i.e. one that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php)) or an event object (i.e. one that implements [`EventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) with an associated connection object set via that event object's `setConnection()` method).
 
 ### Logging
 
-TODO
+Plugins can gain access to the same [logger instance used by core logic](Usage#logging) by implementing [`LoggerAwareInterface`](https://github.com/php-fig/log/blob/master/Psr/Log/LoggerAwareInterface.php). Though this is relatively trivial to do, as the interface only contains a single `setLogger()` method, a shortcut to doing so is to extend [`AbstractPlugin`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/AbstractPlugin.php), which provides an implementation of the interface.
+
+Once obtained via `setLogger()`, the logger object can be used to log whatever events may be relevant to monitoring or debugging the plugin. In particular, one noteworthy shortcoming of Phergie's use of event callbacks is that there's no way to accurately attribute events sent by plugins in log messages (for debugging purposes) that isn't extremely hacky. As such, logging a message when a plugin sends an event is an advisable practice.
 
 ## Customization
 
-TODO
+The bot is represented by the [`Bot`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/Bot.php) class, which is used by the [bot runner](https://github.com/phergie/phergie-irc-bot-react/blob/master/bin/phergie). In addition to the [[logger|Usage#logging]], this class supports replacing other dependencies via configuration.
+
+* `'client'` - an object that implements [`ClientInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/ClientInterface.php) and is used for low-level IRC client-server interactions and emission of custom events, e.g. [`Client`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/Client.php)
+* `'parser'` - an object that implements [`ParserInterface`](https://github.com/phergie/phergie-irc-parser/blob/master/src/ParserInterface.php) and is used to parse data from streams of IRC interactions, e.g. [`Parser`](https://github.com/phergie/phergie-irc-parser/blob/master/src/Parser.php)
+* `'converter'` - an object that implements [`ParserConverterInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) and is used convert parsed IRC interaction data into event objects, e.g. [`ParserConverter`](https://github.com/phergie/phergie-irc-event/blob/master/src/ParserConverter.php)
+* `'eventQueue'` - an object that implements [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php) and is used to queue and send events to IRC servers, e.g. [`EventQueue`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php)
+
+```php
+return array(
+  'connections' => array(
+    // ...
+  ),
+  'plugins' => array(
+    // ...
+  ),
+  'client' => new My\Client,
+  'parser' => new My\Parser,
+  'converter' => new My\Converter,
+  'eventQueue' => new My\EventQueue
+);
+```
 
 ## Tests
 
