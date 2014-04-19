@@ -65,7 +65,6 @@ To install the plugin, open the `composer.json` file created to install the bot 
 Now that the plugin is installed, it needs to be added to the Phergie configuration file. Within the array returned by that file, in addition to the `'connections'` key added in the last section, there must be also a `'plugins'` key that references an array of one or more plugin instances.
 
 ```php
-// ...
 return array(
   // ...
   'plugins' => array(
