@@ -83,6 +83,10 @@ Plugins can gain access to the same [logger instance used by core logic](Usage#l
 
 Once obtained via `setLogger()`, the logger object can be used to log whatever events may be relevant to monitoring or debugging the plugin. In particular, one noteworthy shortcoming of Phergie's use of event callbacks is that there's no way to accurately attribute events sent by plugins in log messages (for debugging purposes) that isn't extremely hacky. As such, logging a message when a plugin sends an event is an advisable practice.
 
+### Installation
+
+Plugins are conventionally installed [[using composer|Usage#plugins]]. To support this, a [`composer.json` file](https://getcomposer.org/doc/04-schema.md) should be included with the plugin source code that provides information about the plugin and any [dependencies](https://getcomposer.org/doc/04-schema.md#package-links) it has on other plugins or libraries. See the `composer.json` files included with [[existing plugins|Plugins]].
+
 ## Customization
 
 The bot is represented by the [`Bot`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/Bot.php) class, which is used by the [bot runner](https://github.com/phergie/phergie-irc-bot-react/blob/master/bin/phergie). In addition to the [[logger|Usage#logging]], this class supports replacing other dependencies via configuration.
