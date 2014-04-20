@@ -75,7 +75,9 @@ $eventEmitter->emit('namespace.event.subevent', $parameters);
 
 Event names are specified as strings. They are conventionally namespaced to avoid naming collisions with other plugins, with name segments delimited using periods.
 
-`$parameters` is an array of parameter values received by event handler methods of subscribed plugins. In order for core logic that supports [[connection-specific plugins|Usage#connection-specific-plugins]] to work, one of these parameter values must associate the emitted event with a connection. Supported values include a connection object (i.e. one that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php)) or an event object (i.e. one that implements [`EventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) with an associated connection object set via that event object's `setConnection()` method).
+`$parameters` is an array of parameter values received by event handler methods of subscribed plugins.
+
+**Important**: In order for core logic that supports [[connection-specific plugins|Usage#connection-specific-plugins]] to work, one of these values contained in `$parameters` must associate the emitted event with a connection. Supported values for this purpose include a connection object (i.e. one that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php)) or an event object (i.e. one that implements [`EventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) with an associated connection object set via that event object's `setConnection()` method).
 
 ### Logging
 
