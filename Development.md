@@ -65,6 +65,8 @@ original event and implements
 
 #### Plugin Events
 
+The bot does not provide any means by which plugins can directly access each other, short of injecting one into another via configuration. These events provide a more flexible means of detecting if a plugin is loaded and getting access to the corresponding object when one is.
+
 * **plugin.all** - occurs when any plugin is loaded
 * **plugin.global** - occurs when a plugin that is not connection-specific is loaded
 * **plugin.connection** - occurs when a plugin that is connection-specific is loaded
