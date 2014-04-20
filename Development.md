@@ -34,6 +34,8 @@ that event.
 
 ### Supported Events
 
+#### IRC Events
+
 * **irc.received.each** - occurs when any type of event is received from a server
 * **irc.received.TYPE** - occurs when an event of type `TYPE` (e.g. `privmsg`) is received from a server
 * **irc.sending.all** - occurs after an event has been processed by all plugins, at which point all responses have been enqueued
@@ -50,9 +52,7 @@ Valid values for `TYPE` are lowercase strings that include the following:
 
 Note that the bot handles sending [connection registration events](http://tools.ietf.org/html/rfc1459.html#section-4.1), so there's no need for a plugin to do so, but plugins can still subscribe to these events.
 
-### Event Handlers
-
-Event handler methods typically accept two parameters:
+IRC event handler methods typically accept two parameters:
 * `$event`, an object that contains data about the event and implements [`EventInterface`](Even://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php)
 or subinterfaces of it such as
 [`UserEventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/UserEventInterface.php),
@@ -62,6 +62,14 @@ and
 * `$queue`, an object used to send events back to the server that sent the
 original event and implements
 [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php), a subinterface of [`GeneratorInterface`](https://github.com/phergie/phergie-irc-generator/blob/master/src/GeneratorInterface.php) where most of its methods are found.
+
+#### Plugin Events
+
+* **plugin.all** - occurs when any plugin is loaded
+* **plugin.global** - occurs when a plugin that is not connection-specific is loaded
+* **plugin.connection** - occurs when a plugin that is connection-specific is loaded
+
+Each of these events receives the plugin object (that implements [`PluginInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginInterface.php)) that was loaded as its first parameter. The `plugin.connection` event receives the associated connection object (that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/ConnectionInterface.php)) as its second parameter.
 
 ### Custom Events
 
