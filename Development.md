@@ -97,7 +97,7 @@ Once obtained via `setLogger()`, the logger object can be used to log whatever e
 
 ### Installation
 
-Plugins are conventionally installed [[using composer|Usage#plugins]]. To support this, a [`composer.json` file](https://getcomposer.org/doc/04-schema.md) should be included with the plugin source code that provides information about the plugin and any [dependencies](https://getcomposer.org/doc/04-schema.md#package-links) it has on other plugins or libraries. See the `composer.json` files included with [[existing plugins|Plugins]].
+Plugins are conventionally installed [[using composer|Usage#plugins]]. To support this, a [`composer.json` file](https://getcomposer.org/doc/04-schema.md) should be included with the plugin source code that provides information about the plugin and any [dependencies](https://getcomposer.org/doc/04-schema.md#package-links) it has on other plugins or libraries. See the `composer.json` files included with [[existing plugins|Plugins]] for examples.
 
 ## Customization
 
