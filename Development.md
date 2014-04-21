@@ -99,6 +99,10 @@ Once obtained via `setLogger()`, the logger object can be used to log whatever e
 
 Plugins are conventionally installed [[using composer|Usage#plugins]]. To support this, a [`composer.json` file](https://getcomposer.org/doc/04-schema.md) should be included with the plugin source code that provides information about the plugin and any [dependencies](https://getcomposer.org/doc/04-schema.md#package-links) it has on other plugins or libraries. See the `composer.json` files included with [[existing plugins|Plugins]] for examples.
 
+### Tools
+
+The `phergie-scaffold` tool was created to automate the creation of files commonly included by core plugin repositories. It was designed to be generic enough to support the creation of third-party plugins as well. See [its GitHub repository](https://github.com/phergie/phergie-irc-plugin-react-scaffold) for more information.
+
 ## Customization
 
 The bot is represented by the [`Bot`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/Bot.php) class, which is used by the [bot runner](https://github.com/phergie/phergie-irc-bot-react/blob/master/bin/phergie). In addition to the [[logger|Usage#logging]], this class supports replacing other dependencies via configuration.
