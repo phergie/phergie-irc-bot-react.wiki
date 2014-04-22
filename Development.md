@@ -133,7 +133,7 @@ return array(
 
 ### Plugin Processors
 
-Plugins sometimes require dependency injection or some other form of modification after they're loaded. This is handled by plugin processors, which can be set via the `'pluginProcessors'` configuration key as an array of objects implementing [`PluginProcessorInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginProcessor/PluginProcessorInterface.php). If no value is set, by default, the bot will use these plugin processors:
+Plugins sometimes require some common form of dependency injection or other modification after they're loaded. This is handled by plugin processors, which can be set via the `'pluginProcessors'` configuration key as an array of objects implementing [`PluginProcessorInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginProcessor/PluginProcessorInterface.php). If no value is set, by default, the bot will use these plugin processors:
 
 * [`EventEmitterInjector`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginProcessor/EventEmitterInjector.php) injects the plugin with the bot's client if the plugin implements [`EventEmitterAwareInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventEmitterAwareInterface.php). If so, the plugin can use the client to emit events to which other plugins can subscribe.
 * [`LoggerInjector`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginProcessor/LoggerInjector.php) injects the plugin with the same logger used by the bot if the plugin implements [`LoggerAwareInterface`](https://github.com/php-fig/log/blob/master/Psr/Log/LoggerAwareInterface.php).
