@@ -53,6 +53,7 @@ Valid values for `TYPE` are lowercase strings that include the following:
 Note that the bot handles sending [connection registration events](http://tools.ietf.org/html/rfc1459.html#section-4.1), so there's no need for a plugin to do so, but plugins can still subscribe to these events.
 
 IRC event handler methods typically accept two parameters:
+
 * `$event`, an object that contains data about the event and implements [`EventInterface`](Even://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php)
 or subinterfaces of it such as
 [`UserEventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/UserEventInterface.php),
@@ -62,6 +63,8 @@ and
 * `$queue`, an object used to send events back to the server that sent the
 original event and implements
 [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php), a subinterface of [`GeneratorInterface`](https://github.com/phergie/phergie-irc-generator/blob/master/src/GeneratorInterface.php) where most of its methods are found.
+
+One exception to this is the `'irc.sending.all'` event, which takes only the `$queue` parameter.
 
 #### Plugin Events
 
