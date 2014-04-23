@@ -75,7 +75,7 @@ The bot does not provide any means by which plugins can directly access each oth
 * **plugin.connection** - occurs when a plugin that is connection-specific is loaded
 * **plugin.all** - occurs after all plugins have been loaded
 
-With the exception of the `'plugin.all'` event, each of the above events receives the plugin object (that implements [`PluginInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginInterface.php)) that was loaded as its first parameter. The `plugin.connection` event receives the associated connection object (that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/ConnectionInterface.php)) as its second parameter.
+With the exception of the `'plugin.all'` event, each of the above events receives the plugin object (that implements [`PluginInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginInterface.php)) that was loaded as its first parameter. The `'plugin.connection'` event receives the associated connection object (that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/ConnectionInterface.php)) as its second parameter.
 
 The `'plugin.all'` event receives an array of global plugins as its first parameter and an array of connection objects (from which plugin objects can be retrieved using their `getPlugins()` method) as its second parameter.
 
