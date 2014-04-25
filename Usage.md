@@ -77,33 +77,6 @@ Like the [`Connection`](https://github.com/phergie/phergie-irc-bot-react/blob/ma
 
 For more plugins to install, check out the [[Plugins|Plugins]] wiki page.
 
-### Connection-Specific Plugins
-
-Plugins specified in the array referenced by the configuration file's `'plugins'` key listen for events on all configured connections. In instances where a single Phergie installation is configured to use multiple connections, it may be desirable for a plugin to listen for events on some of those connections, but not others.
-
-To accomplish this, instead of specifying this plugin in the `'plugins'` key of the configuration file array as shown earlier, specify it within an array referenced by the `'plugins'` key of the desired connection's configuration.
-
-```php
-use Phergie\Irc\Bot\React\Connection;
-return array(
-  // ...
-  'plugins' => array(
-    new \Phergie\Plugin\React\Foo\Plugin
-  ),
-  'connections' => array(
-    // ...
-    new Connection(array(
-      // ...
-      'plugins' => array(
-        new \Phergie\Plugin\React\Pong\Plugin
-      )
-    ))
-  )
-);
-```
-
-In the above example, the Pong plugin will only process events from the shown connection, while the Foo plugin will process events from all connections.
-
 ## Usage
 
 Now that connection information has been added to the configuration file, a plugin has been installed, and that plugin has been enabled in the configuration file, the bot is read to be run. To do this, from the created directory, execute the bot runner with the path to the configuration file.
