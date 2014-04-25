@@ -109,8 +109,6 @@ Event names are specified as strings. They are conventionally namespaced to avoi
 
 `$parameters` is an array of parameter values received by event handler methods of subscribed plugins.
 
-**Important**: In order for core logic that supports [[connection-specific plugins|Usage#connection-specific-plugins]] to work, one of these values contained in `$parameters` must associate the emitted event with a connection. Supported values for this purpose include a connection object (i.e. one that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php)) or an event object (i.e. one that implements [`EventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) with an associated connection object set via that event object's `setConnection()` method).
-
 ### Logging
 
 Plugins can gain access to the same [logger instance used by core logic](Usage#logging) by implementing [`LoggerAwareInterface`](https://github.com/php-fig/log/blob/master/Psr/Log/LoggerAwareInterface.php). Though this is relatively trivial to do, as the interface only contains a single `setLogger()` method, a shortcut to doing so is to extend [`AbstractPlugin`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/AbstractPlugin.php), which provides an implementation of the interface.
