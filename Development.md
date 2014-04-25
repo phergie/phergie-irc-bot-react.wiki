@@ -4,8 +4,8 @@ Plugins are classes that implement the
 [`PluginInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginInterface.php)
 interface. This interface contains a single method, `getSubscribedEvents()`,
 which returns an associative array in which the keys are event names and the
-values are names of instance methods in the plugin class to handle those
-events.
+values are either valid callbacks or names of instance methods in the plugin 
+class to handle those events (i.e. `'methodName'` as a convenient shorthand for `array($this, 'methodName')`).
 
 ```php
 use Phergie\Irc\Event\EventInterface;
