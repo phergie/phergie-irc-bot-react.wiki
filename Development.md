@@ -66,24 +66,9 @@ original event and implements
 
 One exception to this is the `'irc.sending.all'` event, which takes only the `$queue` parameter.
 
-#### Plugin Events
-
-The bot does not provide any means by which plugins can directly access each other, short of injecting one into another via configuration. These events provide a more flexible means of detecting if a plugin is loaded and getting access to the corresponding object when one is.
-
-* **plugin.each** - occurs when any plugin is loaded
-* **plugin.global** - occurs when a plugin that is not connection-specific is loaded
-* **plugin.connection** - occurs when a plugin that is connection-specific is loaded
-* **plugin.all** - occurs after all plugins have been loaded
-
-With the exception of the `'plugin.all'` event, each of the above events receives the plugin object (that implements [`PluginInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginInterface.php)) that was loaded as its first parameter. The `'plugin.connection'` event receives the associated connection object (that implements [`ConnectionInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/ConnectionInterface.php)) as its second parameter.
-
-The `'plugin.all'` event receives an array of global plugins as its first parameter and an array of connection objects (from which plugin objects can be retrieved using their `getPlugins()` method) as its second parameter.
-
 ### Asynchronous and Timed Events
 
-To have a plugin execute a method on a short (normally sub-second) interval, have it subscribe to the `'irc.tick'` event. To have more control over the interval, your plugin must access the [event loop](https://github.com/reactphp/event-loop#eventloop-component) of the bot's client. For this to happen, the plugin must implement [`LoopAwareInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/LoopAwareInterface.php). Thought this is trivial to do, a shortcut to doing so is to extend [`AbstractPlugin`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/AbstractPlugin.php), which provides an implementation of the interface.
-
-In order to execute the code necessary to register a timed callback with the event loop using [its related methods](https://github.com/reactphp/event-loop/blob/fd0986dfd8814dd92a05e6481ba6c4b6ca54cf3e/LoopInterface.php#L46-105), you must gain access to the plugin object at a point after the event loop has been injected into it. To do this, have the plugin subscribe to one of the plugin events, such as `'plugin.all'`.
+To have a plugin execute a method on a short (normally sub-second) interval, have it subscribe to the `'irc.tick'` event. To have more control over the interval, your plugin must access the [event loop](https://github.com/reactphp/event-loop#eventloop-component) of the bot's client. For this to happen, the plugin must implement [`LoopAwareInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/LoopAwareInterface.php).
 
 ```php
 use Phergie\Irc\Client\React\LoopAwareInterface;
@@ -97,15 +82,6 @@ class Plugin implements PluginInterface, LoopAwareInterface
     public function setLoop(LoopInterface $loop)
     {
         $this->loop = $loop;
-    }
-
-    public function getSubscribedEvents()
-    {
-        'plugin.all' => 'addTimedCallback',
-    }
-
-    public function addTimedCallback(array $plugins, array $connections)
-    {
         $this->loop->addPeriodicTimer(
             5,                            // Every 5 seconds...
             array($this, 'timedCallback') // ... execute this callback
