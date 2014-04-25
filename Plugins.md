@@ -4,5 +4,6 @@
 * **[JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart)** - provides commands to instruct the bot to join and part channels
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to terminate a connection
+* **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
 
 Edit this page to add yours! :)
