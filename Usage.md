@@ -24,7 +24,7 @@ Connecting to an IRC server requires at minimum the hostname of the server and a
 Within the array returned by the Phergie configuration file, there must be a `'connections'` key that references an array of one or more connection instances.
 
 ```php
-use Phergie\Irc\Bot\React\Connection;
+use Phergie\Irc\Connection;
 return array(
   'connections' => array(
     new Connection(array(
