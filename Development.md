@@ -77,12 +77,9 @@ use React\EventLoop\LoopInterface;
 
 class Plugin implements PluginInterface, LoopAwareInterface
 {
-    protected $loop;
-
     public function setLoop(LoopInterface $loop)
     {
-        $this->loop = $loop;
-        $this->loop->addPeriodicTimer(
+        $loop->addPeriodicTimer(
             5,                            // Every 5 seconds...
             array($this, 'timedCallback') // ... execute this callback
         );
