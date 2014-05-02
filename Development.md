@@ -38,7 +38,7 @@ that event.
 
 * **irc.received.each** - occurs when any type of event is received from a server
 * **irc.received.TYPE** - occurs when an event of type `TYPE` (e.g. `privmsg`) is received from a server
-* **irc.sending.all** - occurs after an event has been processed by all plugins, at which point all responses have been enqueued
+* **irc.sending.all** - occurs after an event has been processed by all plugins, at which point all synchronous responses have been enqueued
 * **irc.sending.each** - occurs before any type of event is sent to a server
 * **irc.sending.TYPE** - occurs before an event of type `TYPE` (e.g. `privmsg`) is sent to a server
 * **irc.sent.each** - occurs after any type of event is sent to a server
