@@ -8,8 +8,8 @@ values are either valid callbacks or names of instance methods in the plugin
 class to handle those events (i.e. `'methodName'` as a convenient shorthand for `array($this, 'methodName')`).
 
 ```php
-use Phergie\Irc\Event\EventInterface;
-use Phergie\Irc\Bot\React\EventQueueInterface;
+use Phergie\Irc\Event\EventInterface as Event;
+use Phergie\Irc\Bot\React\EventQueueInterface as Queue;
 use Phergie\Irc\Bot\React\PluginInterface;
 
 class ExamplePlugin implements PluginInterface
@@ -21,7 +21,7 @@ class ExamplePlugin implements PluginInterface
         );
     }
 
-    public function onPrivmsg(EventInterface $event, EventQueueInterface $queue)
+    public function onPrivmsg(Event $event, Queue $queue)
     {
         // ...
     }
