@@ -156,7 +156,9 @@ Plugins sometimes require some common form of dependency injection or other modi
 * [`LoggerInjector`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginProcessor/LoggerInjector.php) injects the plugin with the same [[logger used by the bot|Usage#logging]] if the plugin implements [`LoggerAwareInterface`](https://github.com/php-fig/log/blob/master/Psr/Log/LoggerAwareInterface.php).
 * [`LoopInjector`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginProcessor/LoopInjector.php) injects the plugin with the [event loop](https://github.com/reactphp/event-loop#eventloop-component) used by the bot's client if the client implements [`LoopAccessorInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/LoopAccessorInterface.php) and the plugin implements [`LoopAwareInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/LoopAwareInterface.php). If so, the plugin can use the event loop to execute stream and timed operations.
 
-## Tests
+## Core Development
+
+### Running Tests
 
 To run the phergie-irc-bot-react unit test suite:
 
