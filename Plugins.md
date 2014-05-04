@@ -1,3 +1,5 @@
+## Available Plugins
+
 * **[AutoJoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin)** - automatically join channels when connecting to servers
 * **[Command](https://github.com/phergie/phergie-irc-plugin-react-command)** - parses custom commands within IRC messages and emits them as events for other plugins to consume
 * **[CommandHelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp)** - provides usage information for available bot commands to users
@@ -9,3 +11,76 @@
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
 
 Edit this page to add yours! :)
+
+## Plugins to Port
+
+Below is a list of [plugins from Phergie v2](https://github.com/phergie/phergie/tree/master/Phergie/Plugin) and the status of porting them to Phergie v3.
+
+Status Key:
+* **Open** - free to be worked on
+* In Progress - a contributor is currently working on a port
+* Done - port is complete and available for use
+* Deprecated - functionality has been moved to core or is not planned for porting
+* Blocked - a dependency presently prevents progress on porting
+
+| Plugin  | Status | Notes |
+| ------- | ------ | ----- |
+| [Acl](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Acl.php) | Done | [EventFilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter) |
+| [Ai](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ai.php) | **Open** | |
+| [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
+| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | Blocked | Needs Http |
+| [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [AutoJoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
+| [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | **Open** | |
+| BeerScore | Blocked | Needs Http |
+| [Cache](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cache.php) | Deprecated | Use [existing third-party caching libraries](https://packagist.org/search/?q=cache) instead |
+| [Caffeine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Caffeine.php) | **Open** | |
+| [Censor](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Censor.php) | Blocked | Needs [new API](http://wiki.cdyne.com/index.php/Profanity_Filter#Unsupported) |
+| [Cocktail](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cocktail.php) | **Open** | |
+| [Command](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Command.php) | Done | [Command](https://github.com/phergie/phergie-irc-plugin-react-command) |
+| [Cookie](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cookie.php) | **Open** | |
+| [Cron](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cron.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/wiki/Development#asynchronous-and-timed-events) |
+| [Ctcp](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ctcp.php) | **Open** | |
+| [Daddy](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Daddy.php) | **Open** | Low-hanging fruit |
+| [Db](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Db.php) | **Open** | Could stand to be supplemented/replaced by a DBAL |
+| [Dice](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Dice.php) | **Open** | Low-hanging fruit |
+| [Encoding](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Encoding.php) | **Open** | Should be replaced with a library, third-party if available |
+| [FeedManager](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedManager.php) | **Open** | |
+| [FeedParser](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedParser.php) | Deprecated | Use [existing third-party feed parsing libraries](https://packagist.org/search/?q=feed) instead |
+| [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ticker.php) | **Open** | |
+| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | Blocked | Needs Http |
+| [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [CommandHelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
+| [Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | In Progress | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
+| [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client |
+| [Invisible](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Invisible.php) | **Open** | Low-hanging fruit |
+| [Join](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Join.php) | Done | [JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart) |
+| [Karma](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Karma.php) | **Open** | |
+| [Lart](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Lart.php) | **Open** | |
+| [Logging](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Logging.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/wiki/Development#logging) |
+| [Message](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Message.php) | Deprecated | [Command](https://github.com/phergie/phergie-irc-plugin-react-command/) |
+| [NickServ](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/NickServ.php) | **Open** | |
+| [Part](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Part.php) | Done | [JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart/) |
+| [Php](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Php.php) | **Open** | |
+| [Ping](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ping.php) | **Open** | |
+| [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | **Open** | |
+| [Pong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Pong.php) | Done | [Pong](https://github.com/phergie/phergie-irc-plugin-react-pong) |
+| [Prioritize](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Prioritize.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php) |
+| [Puppet](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Puppet.php) | **Open** | |
+| [Quit](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Quit.php) | Done | [Quit](https://github.com/phergie/phergie-irc-plugin-react-quit) |
+| [Reload](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Reload.php) | Deprecated | |
+| [Remind](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Remind.php) | **Open** | |
+| [Serve](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Serve.php) | **Open** | Support for Censor desirable |
+| [SpellCheck](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/SpellCheck.php) | **Open** | |
+| [Tea](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tea.php) | **Open** | |
+| [Temperature](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Temperature.php) | Deprecated | Use an [existing third-party measurement conversion library](https://packagist.org/search/?q=measure) instead |
+| [TerryChay](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TerryChay.php) | Blocked | Needs Http |
+| [TheFuckingWeather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TheFuckingWeather.php) | Blocked | Needs Http |
+| [Time](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Time.php) | Deprecated | Use an [existing third-party time formatting library](https://packagist.org/search/?q=time) instead |
+| [Tld](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tld.php) | **Open** | |
+| [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | Blocked | Needs Http, Url |
+| [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
+| [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
+| [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | Blocked | Needs Http |
+| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | Blocked | Needs Http |
+| [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | **Open** | |
+| [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | Blocked | Needs Http |
+| [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Blocked | Needs Http, Url |
