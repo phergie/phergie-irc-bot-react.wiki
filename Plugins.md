@@ -30,14 +30,14 @@ Status Key:
 | [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
 | [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | Blocked | Needs Http |
 | [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [AutoJoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
-| [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | **Open** | |
+| [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | Blocked | Needs Serve |
 | BeerScore | Blocked | Needs Http |
 | [Cache](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cache.php) | Deprecated | Use [existing third-party caching libraries](https://packagist.org/search/?q=cache) instead |
-| [Caffeine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Caffeine.php) | **Open** | |
+| [Caffeine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Caffeine.php) | Blocked | Needs Serve |
 | [Censor](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Censor.php) | Blocked | Needs [new API](http://wiki.cdyne.com/index.php/Profanity_Filter#Unsupported) |
-| [Cocktail](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cocktail.php) | **Open** | |
+| [Cocktail](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cocktail.php) | Blocked | Needs Serve |
 | [Command](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Command.php) | Done | [Command](https://github.com/phergie/phergie-irc-plugin-react-command) |
-| [Cookie](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cookie.php) | **Open** | |
+| [Cookie](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cookie.php) | Blocked | Needs Serve |
 | [Cron](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cron.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/wiki/Development#asynchronous-and-timed-events) |
 | [Ctcp](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ctcp.php) | **Open** | |
 | [Daddy](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Daddy.php) | **Open** | Low-hanging fruit |
@@ -70,7 +70,7 @@ Status Key:
 | [Remind](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Remind.php) | **Open** | |
 | [Serve](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Serve.php) | **Open** | Support for Censor desirable |
 | [SpellCheck](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/SpellCheck.php) | **Open** | |
-| [Tea](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tea.php) | **Open** | |
+| [Tea](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tea.php) | Blocked | Needs Serve |
 | [Temperature](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Temperature.php) | Deprecated | Use an [existing third-party measurement conversion library](https://packagist.org/search/?q=measure) instead |
 | [TerryChay](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TerryChay.php) | Blocked | Needs Http |
 | [TheFuckingWeather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TheFuckingWeather.php) | Blocked | Needs Http |
@@ -81,6 +81,6 @@ Status Key:
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
 | [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | Blocked | Needs Http |
 | [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | Blocked | Needs Http |
-| [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | **Open** | |
+| [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
 | [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | Blocked | Needs Http |
 | [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Blocked | Needs Http, Url |
