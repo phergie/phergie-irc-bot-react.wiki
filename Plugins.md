@@ -74,7 +74,7 @@ Status Key:
 | [Tea](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tea.php) | Blocked | Needs Serve |
 | [Temperature](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Temperature.php) | Deprecated | Use an [existing third-party measurement conversion library](https://packagist.org/search/?q=measure) instead |
 | [TerryChay](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TerryChay.php) | Blocked | Needs Http |
-| [TheFuckingWeather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TheFuckingWeather.php) | Blocked | Needs Http |
+| [TheFuckingWeather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TheFuckingWeather.php) | Done | [TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather) |
 | [Time](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Time.php) | Deprecated | Use an [existing third-party time formatting library](https://packagist.org/search/?q=time) instead |
 | [Tld](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tld.php) | **Open** | |
 | [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | Blocked | Needs Http, Url |
