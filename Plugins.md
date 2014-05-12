@@ -30,10 +30,10 @@ Status Key:
 | [Acl](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Acl.php) | Done | [phergie/phergie-irc-plugin-react-eventfilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter) |
 | [Ai](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ai.php) | **Open** | |
 | [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
-| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | Blocked | Needs Http |
+| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | **Open** | Should use [Http](#http) |
 | [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [phergie/phergie-irc-plugin-react-autojoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
 | [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | Blocked | Needs Serve |
-| [BeerScore](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/BeerScore.php) | Blocked | Needs Http |
+| [BeerScore](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/BeerScore.php) | **Open** | Should use [Http](#http) |
 | [Cache](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cache.php) | Deprecated | Use [existing third-party caching libraries](https://packagist.org/search/?q=cache) instead |
 | [Caffeine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Caffeine.php) | Blocked | Needs Serve |
 | [Censor](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Censor.php) | Blocked | Needs [new API](http://wiki.cdyne.com/index.php/Profanity_Filter#Unsupported) |
@@ -49,9 +49,9 @@ Status Key:
 | [FeedManager](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedManager.php) | **Open** | |
 | [FeedParser](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedParser.php) | Deprecated | Use [existing third-party feed parsing libraries](https://packagist.org/search/?q=feed) instead |
 | [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ticker.php) | **Open** | |
-| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | Blocked | Needs Http |
+| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | **Open** | Should use [Http](#http) |
 | [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [phergie/phergie-irc-plugin-react-commandhelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
-| [Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | In Progress | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
+| <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | In Progress | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
 | [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client |
 | [Invisible](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Invisible.php) | **Open** | Low-hanging fruit |
 | [Join](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Join.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart) |
@@ -74,15 +74,15 @@ Status Key:
 | [SpellCheck](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/SpellCheck.php) | **Open** | |
 | [Tea](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tea.php) | Blocked | Needs Serve |
 | [Temperature](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Temperature.php) | Deprecated | Use an [existing third-party measurement conversion library](https://packagist.org/search/?q=measure) instead |
-| [TerryChay](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TerryChay.php) | Blocked | Needs Http |
+| [TerryChay](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TerryChay.php) | **Open** | Should use [Http](#http) |
 | [TheFuckingWeather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TheFuckingWeather.php) | Done | [phergie/phergie-irc-plugin-react-thefuckingweather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather) |
 | [Time](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Time.php) | Deprecated | Use an [existing third-party time formatting library](https://packagist.org/search/?q=time) instead |
 | [Tld](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tld.php) | **Open** | |
 | [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | Blocked | Needs Http, Url |
 | [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
-| [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | Blocked | Needs Http |
-| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | Blocked | Needs Http |
+| [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
+| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | **Open** | Should use [Http](#http) |
 | [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
-| [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | Blocked | Needs Http |
+| [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | **Open** | Should use [Http](#http) |
 | [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Blocked | Needs Http, Url |
