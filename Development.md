@@ -83,6 +83,45 @@ original event and implements
 
 One exception to this is the `'irc.sending.all'` event, which takes only the `$queue` parameter.
 
+### Responding to Events
+
+Plugins typically respond to events by sending a command to the server, such as sending a message back to the channel in which an event occurred. This is done using the `$queue` parameter passed to the event handler method as described at the end of the previous section. Here's an example:
+
+```php
+use Phergie\Irc\Event\UserEventInterface as Event;
+use Phergie\Irc\Bot\React\EventQueueInterface as Queue;
+use Phergie\Irc\Bot\React\PluginInterface;
+
+class GreeterPlugin implements PluginInterface
+{
+    public function getSubscribedEvents()
+    {
+        return array(
+            'irc.received.join' => 'onJoin',
+        );
+    }
+
+    public function onJoin(Event $event, Queue $queue)
+    {
+        $channel = $event->getSource();
+        $message = 'Welcome to the channel ' . $event->getNick() . '!';
+        $queue->ircPrivmsg($channel, $message);
+    }
+}
+```
+
+This plugin has subscribed to the `'irc.received.join'` event, which occurs whenever a user joins a channel in which the bot is present. When this event occurs, the plugin's `onJoin()` method is invoked. 
+
+This method receives two parameters:
+* `$event`, an object that implements [`UserEventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/UserEventInterface.php)
+* `$queue`, an object that implements [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php)
+
+To get the channel in which the original event occurred, `onJoin()` invokes `$event->getSource()`. If the event occurs in a channel, `getSource()` will return the name of that channel. If the event occurs as a direct interaction between another user and the bot, `getSource()` will instead return the nickname of that user.
+
+`'irc.received.join'` events always occur in channels. To address a user who joins a channel, `onJoin()` needs that user's nickname, which it obtains using `$event->getNick()`. This method always returns the nickname of the event's originating user, as opposed to `$event->getSource()` which returns either that nickname or the name of a channel depending on the context of the event.
+
+Finally, `onJoin()` invokes `$queue->ircPrivmsg()` to send the constructed message back to the channel.
+
 ### Asynchronous and Timed Events
 
 To have a plugin execute a method on a short (normally sub-second) interval, have it subscribe to the `'irc.tick'` event. To have more control over the interval, your plugin must access the [event loop](https://github.com/reactphp/event-loop#eventloop-component) of the bot's client. For this to happen, the plugin must implement [`LoopAwareInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/LoopAwareInterface.php).
