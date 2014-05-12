@@ -1,5 +1,22 @@
 ## Developing Plugins
 
+### What You Need
+
+The `phergie-scaffold` tool was created to automate the creation of files commonly included by plugin repositories. See [its GitHub repository](https://github.com/phergie/phergie-irc-plugin-react-scaffold) for more information on installing and using it.
+
+Alternatively, create a directory containing a `composer.json` file with the contents shown below, then run `composer install`. This will install the bot and all its dependencies. See [Composer documentation](https://getcomposer.org/doc/00-intro.md) for further information.
+
+```json
+{
+  "minimum-stability": "dev",
+  "require": {
+    "phergie/phergie-irc-bot-react": "dev-master"
+  }
+}
+```
+
+## Plugins Defined
+
 Plugins are classes that implement the
 [`PluginInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/PluginInterface.php)
 interface. This interface contains a single method, `getSubscribedEvents()`,
@@ -60,7 +77,7 @@ or subinterfaces of it such as
 [`ServerEventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/ServerEventInterface.php),
 and [`CtcpEventInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/CtcpEventInterface.php);
 and
-* `$queue`, an object used to send events back to the server that sent the
+* `$queue`, an object that sends events back to the server that sent the
 original event and implements
 [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php), a subinterface of [`GeneratorInterface`](https://github.com/phergie/phergie-irc-generator/blob/master/src/GeneratorInterface.php) where most of its methods are found.
 
@@ -115,10 +132,6 @@ Once obtained via `setLogger()`, the logger object can be used to log whatever e
 ### Installation
 
 Plugins are conventionally installed [[using composer|Usage#plugins]]. To support this, a [`composer.json` file](https://getcomposer.org/doc/04-schema.md) should be included with the plugin source code that provides information about the plugin and any [dependencies](https://getcomposer.org/doc/04-schema.md#package-links) it has on other plugins or libraries. See the `composer.json` files included with [[existing plugins|Plugins]] for examples.
-
-### Tools
-
-The `phergie-scaffold` tool was created to automate the creation of files commonly included by core plugin repositories. It was designed to be generic enough to support the creation of third-party plugins as well. See [its GitHub repository](https://github.com/phergie/phergie-irc-plugin-react-scaffold) for more information.
 
 ## Customization
 
