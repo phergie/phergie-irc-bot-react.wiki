@@ -15,6 +15,8 @@ Alternatively, create a directory containing a `composer.json` file with the con
 }
 ```
 
+As you're reviewing this page, the [API documentation](http://phergie.github.io/api/namespaces/Phergie.Irc.html) may come in handy.
+
 ## Plugins Defined
 
 Plugins are classes that implement the
