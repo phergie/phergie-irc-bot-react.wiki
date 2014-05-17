@@ -48,7 +48,7 @@ Status Key:
 | [Encoding](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Encoding.php) | **Open** | Should be replaced with a library, third-party if available |
 | [FeedManager](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedManager.php) | **Open** | |
 | [FeedParser](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedParser.php) | Deprecated | Use [existing third-party feed parsing libraries](https://packagist.org/search/?q=feed) instead |
-| [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedTicker.php) | **Open** | |
+| [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedTicker.php) | In Progress | [phergie/phergie-irc-plugin-react-feedticker](https://github.com/phergie/phergie-irc-plugin-react-feedticker) |
 | [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | **Open** | Should use [Http](#http) |
 | [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [phergie/phergie-irc-plugin-react-commandhelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
 | <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | In Progress | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
