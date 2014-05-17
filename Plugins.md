@@ -85,4 +85,4 @@ Status Key:
 | [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | **Open** | Should use [Http](#http) |
 | [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
 | [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | **Open** | Should use [Http](#http) |
-| [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Blocked | Needs Http, Url |
+| [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | In Progress |  |
