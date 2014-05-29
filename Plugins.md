@@ -59,7 +59,7 @@ Status Key:
 | [Lart](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Lart.php) | **Open** | |
 | [Logging](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Logging.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/wiki/Development#logging) |
 | [Message](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Message.php) | Deprecated | [phergie/phergie-irc-plugin-react-command](https://github.com/phergie/phergie-irc-plugin-react-command/) |
-| [NickServ](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/NickServ.php) | In Progress | [phergie/phergie-irc-plugin-react-nickserv](https://github.com/phergie/phergie-irc-plugin-react-nickserv/) |
+| [NickServ](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/NickServ.php) | Done | [phergie/phergie-irc-plugin-react-nickserv](https://github.com/phergie/phergie-irc-plugin-react-nickserv/) |
 | [Part](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Part.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart/) |
 | [Php](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Php.php) | **Open** | |
 | [Ping](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ping.php) | **Open** | |
