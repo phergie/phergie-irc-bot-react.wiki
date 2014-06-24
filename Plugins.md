@@ -8,6 +8,7 @@
 * **[EventFilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter)** - limits processing of incoming events by other plugins based on event metadata
 * **[JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart)** - provides commands to instruct the bot to join and part channels
 * **[NickServ](https://github.com/phergie/phergie-irc-plugin-react-nickserv)** - authenticates the bot with the NickServ agent
+* **[OpsWorksDeployment](https://github.com/blopboard/phergie-irc-plugin-opsworksdeployment)** - provides deployment commands for [Amazon OpsWorks](http://aws.amazon.com/opsworks/)
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
