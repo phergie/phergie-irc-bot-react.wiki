@@ -7,6 +7,7 @@
 * **[Dns](https://github.com/WyriHaximus/PhergieDns)** - enables other plugins to perform [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) lookups and provides a user command for the same
 * **[EventFilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter)** - limits processing of incoming events by other plugins based on event metadata
 * **[FeedTicker](https://github.com/phergie/phergie-irc-plugin-react-feedticker)** - syndicates data from feed items to channels or users
+* **[Http](https://github.com/WyriHaximus/PhergieHttp/)** - provides a basic asynchronous HTTP client for use by other plugins
 * **[JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart)** - provides commands to instruct the bot to join and part channels
 * **[NickServ](https://github.com/phergie/phergie-irc-plugin-react-nickserv)** - authenticates the bot with the NickServ agent
 * **[OpsWorksDeployment](https://github.com/blopboard/phergie-irc-plugin-opsworksdeployment)** - provides deployment commands for [Amazon OpsWorks](http://aws.amazon.com/opsworks/)
@@ -55,7 +56,7 @@ Status Key:
 | [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedTicker.php) | Done | [phergie/phergie-irc-plugin-react-feedticker](https://github.com/phergie/phergie-irc-plugin-react-feedticker) |
 | [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | **Open** | Should use [Http](#http) |
 | [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [phergie/phergie-irc-plugin-react-commandhelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
-| <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | In Progress | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
+| <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | Done | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
 | [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client |
 | [Invisible](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Invisible.php) | **Open** | Low-hanging fruit |
 | [Join](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Join.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart) |
