@@ -82,7 +82,7 @@ Status Key:
 | [TheFuckingWeather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/TheFuckingWeather.php) | Done | [phergie/phergie-irc-plugin-react-thefuckingweather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather) |
 | [Time](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Time.php) | Deprecated | Use an [existing third-party time formatting library](https://packagist.org/search/?q=time) instead |
 | [Tld](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tld.php) | **Open** | |
-| [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | Blocked | Needs Http, Url |
+| [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | In Progress |  [phergie/phergie-irc-plugin-react-twitter](https://github.com/phergie/phergie-irc-plugin-react-twitter) |
 | [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
 | [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
