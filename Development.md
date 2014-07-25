@@ -69,7 +69,7 @@ Valid values for `TYPE` are lowercase strings that include the following:
 * [IRC server reply names](http://tools.ietf.org/html/rfc1459.html#section-6), e.g. `'err_nosuchnick'` or `'rpl_listend'`; and
 * [CTCP client commands](http://www.irchelp.org/irchelp/rfc/ctcpspec.html) prefixed with the string `'ctcp.'`, e.g. `'ctcp.action'`.
 
-Note that the bot handles sending [connection registration events](http://tools.ietf.org/html/rfc1459.html#section-4.1), so there's no need for a plugin to do so, but plugins can still subscribe to these events.
+Note that the bot handles sending [connection registration events](http://tools.ietf.org/html/rfc1459.html#section-4.1), so there's no need for a plugin to do so, but plugins can still subscribe to these events. For example, to have a plugin execute a callback once per connection, have it subscribe to the `irc.event.user` event.
 
 IRC event handler methods typically accept two parameters:
 
