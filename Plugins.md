@@ -57,7 +57,7 @@ Status Key:
 | [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | **Open** | Should use [Http](#http) |
 | [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [phergie/phergie-irc-plugin-react-commandhelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
 | <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | Done | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
-| [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client |
+| [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client, e.g. [clue/php-soap-react](https://github.com/clue/php-soap-react) |
 | [Invisible](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Invisible.php) | **Open** | Low-hanging fruit |
 | [Join](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Join.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart) |
 | [Karma](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Karma.php) | **Open** | |
