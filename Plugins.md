@@ -48,6 +48,7 @@ Status Key:
 | [Cookie](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cookie.php) | Blocked | Needs Serve |
 | [Cron](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cron.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/wiki/Development#asynchronous-and-timed-events) |
 | [Ctcp](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ctcp.php) | **Open** | |
+| [Daddy](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Daddy.php) | Done | [phergie/phergie-irc-plugin-react-daddy](https://github.com/dstockto/phergie-irc-plugin-react-daddy) |
 | [Db](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Db.php) | **Open** | Could stand to be supplemented/replaced by a DBAL |
 | [Dice](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Dice.php) | **Open** | Low-hanging fruit |
 | [Encoding](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Encoding.php) | **Open** | Should be replaced with a library, third-party if available |
