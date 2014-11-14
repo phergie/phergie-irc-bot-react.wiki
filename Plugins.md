@@ -4,6 +4,7 @@
 * **[Command](https://github.com/phergie/phergie-irc-plugin-react-command)** - parses custom commands within IRC messages and emits them as events for other plugins to consume
 * **[CommandAlias](https://github.com/phergie/phergie-irc-plugin-react-commandalias)** - enables use of custom aliases for existing bot commands
 * **[CommandHelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp)** - provides usage information for available bot commands to users
+* **[Daddy](https://github.com/dstockto/phergie-irc-plugin-react-daddy)** - responds to phrases like "Who's your *?"
 * **[Dns](https://github.com/WyriHaximus/PhergieDns)** - enables other plugins to perform [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) lookups and provides a user command for the same
 * **[EventFilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter)** - limits processing of incoming events by other plugins based on event metadata
 * **[FeedTicker](https://github.com/phergie/phergie-irc-plugin-react-feedticker)** - syndicates data from feed items to channels or users
@@ -47,7 +48,6 @@ Status Key:
 | [Cookie](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cookie.php) | Blocked | Needs Serve |
 | [Cron](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Cron.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/wiki/Development#asynchronous-and-timed-events) |
 | [Ctcp](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ctcp.php) | **Open** | |
-| [Daddy](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Daddy.php) | **Open** | Low-hanging fruit |
 | [Db](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Db.php) | **Open** | Could stand to be supplemented/replaced by a DBAL |
 | [Dice](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Dice.php) | **Open** | Low-hanging fruit |
 | [Encoding](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Encoding.php) | **Open** | Should be replaced with a library, third-party if available |
