@@ -10,6 +10,7 @@
 * **[FeedTicker](https://github.com/phergie/phergie-irc-plugin-react-feedticker)** - syndicates data from feed items to channels or users
 * **[Http](https://github.com/WyriHaximus/PhergieHttp/)** - provides a basic asynchronous HTTP client for use by other plugins
 * **[JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart)** - provides commands to instruct the bot to join and part channels
+* **[MagicEightBall](https://github.com/dstockto/phergie-irc-plugin-react-magic-eightball)** - helps users make tough decisions
 * **[NickServ](https://github.com/phergie/phergie-irc-plugin-react-nickserv)** - authenticates the bot with the NickServ agent
 * **[OpsWorksDeployment](https://github.com/blopboard/phergie-irc-plugin-opsworksdeployment)** - provides deployment commands for [Amazon OpsWorks](http://aws.amazon.com/opsworks/)
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
