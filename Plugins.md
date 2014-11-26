@@ -14,6 +14,7 @@
 * **[NickServ](https://github.com/phergie/phergie-irc-plugin-react-nickserv)** - authenticates the bot with the NickServ agent
 * **[OpsWorksDeployment](https://github.com/blopboard/phergie-irc-plugin-opsworksdeployment)** - provides deployment commands for [Amazon OpsWorks](http://aws.amazon.com/opsworks/)
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
+* **[Puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)** - allows a user to effectively speak and act as the bot
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
@@ -73,7 +74,7 @@ Status Key:
 | [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | **Open** | |
 | [Pong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Pong.php) | Done | [phergie/phergie-irc-plugin-react-pong](https://github.com/phergie/phergie-irc-plugin-react-pong) |
 | [Prioritize](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Prioritize.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php) |
-| [Puppet](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Puppet.php) | In Progress | [pschwisow/phergie-irc-plugin-react-puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)|
+| [Puppet](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Puppet.php) | Done | [pschwisow/phergie-irc-plugin-react-puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)|
 | [Quit](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Quit.php) | Done | [phergie/phergie-irc-plugin-react-quit](https://github.com/phergie/phergie-irc-plugin-react-quit) |
 | [Reload](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Reload.php) | Deprecated | |
 | [Remind](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Remind.php) | **Open** | |
