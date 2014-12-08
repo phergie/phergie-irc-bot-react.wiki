@@ -57,7 +57,7 @@ Status Key:
 | [FeedManager](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedManager.php) | **Open** | |
 | [FeedParser](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedParser.php) | Deprecated | Use [existing third-party feed parsing libraries](https://packagist.org/search/?q=feed) instead |
 | [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedTicker.php) | Done | [phergie/phergie-irc-plugin-react-feedticker](https://github.com/phergie/phergie-irc-plugin-react-feedticker) |
-| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | In Progress | Should use [Http](#http) |
+| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | In Progress | [chrismou/phergie-irc-plugin-react-google](https://github.com/chrismou/phergie-irc-plugin-react-google) |
 | [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [phergie/phergie-irc-plugin-react-commandhelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
 | <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | Done | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
 | [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client, e.g. [clue/php-soap-react](https://github.com/clue/php-soap-react) |
