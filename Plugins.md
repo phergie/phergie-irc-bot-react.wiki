@@ -90,7 +90,7 @@ Status Key:
 | [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
 | [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
-| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | **Open** | Should use [Http](#http) |
+| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
 | [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
-| [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | **Open** | Should use [Http](#http) |
+| [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
 | [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Done | [phergie/phergie-irc-plugin-react-youtube](https://github.com/phergie/phergie-irc-plugin-react-youtube) |
