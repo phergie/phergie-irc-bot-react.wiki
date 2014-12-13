@@ -94,3 +94,11 @@ Status Key:
 | [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
 | [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
 | [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Done | [phergie/phergie-irc-plugin-react-youtube](https://github.com/phergie/phergie-irc-plugin-react-youtube) |
+
+## Ideas for New Plugins
+
+Want a plugin that's not listed above? Suggest it by adding a row to the table below!
+
+| Plugin  | Description | Suggested By |
+| ------- | ----------- | ------------ |
+| | |
