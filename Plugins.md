@@ -8,6 +8,7 @@
 * **[Dns](https://github.com/WyriHaximus/PhergieDns)** - enables other plugins to perform [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) lookups and provides a user command for the same
 * **[EventFilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter)** - limits processing of incoming events by other plugins based on event metadata
 * **[FeedTicker](https://github.com/phergie/phergie-irc-plugin-react-feedticker)** - syndicates data from feed items to channels or users
+* **[Google](https://github.com/chrismou/phergie-irc-plugin-react-google)** - perform Google searches for the top result or estimated result count
 * **[Http](https://github.com/WyriHaximus/PhergieHttp/)** - provides a basic asynchronous HTTP client for use by other plugins
 * **[JoinPart](https://github.com/phergie/phergie-irc-plugin-react-joinpart)** - provides commands to instruct the bot to join and part channels
 * **[MagicEightBall](https://github.com/dstockto/phergie-irc-plugin-react-magic-eightball)** - helps users make tough decisions
@@ -16,8 +17,10 @@
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
 * **[Puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)** - allows a user to effectively speak and act as the bot
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
+* **[TextFormatting](https://github.com/chrismou/php-irc-text-formatting)** - a third party library for adding color and styling to your plugin's text output
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
+* **[Weather](https://github.com/chrismou/phergie-irc-plugin-react-weather)** - perform current weather lookups for a given location
 * **[YouTube](https://github.com/phergie/phergie-irc-plugin-react-youtube)** - responds to [YouTube](https://www.youtube.com) URLs with video information
 
 Edit this page to add yours! :)
