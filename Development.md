@@ -1,5 +1,9 @@
 ## Developing Plugins
 
+### Why Plugins?
+
+Plugins should be written when you either want to intercept events received from the IRC server and respond to them in some way or when you want to asynchronously send events to the IRC server. If the problem you're trying to solve with your code doesn't involve interacting with the IRC server in some way, it's probably better to structure it as a library for other plugins to use.
+
 ### What You Need
 
 The `phergie-scaffold` tool was created to automate the creation of files commonly included by plugin repositories. See [its GitHub repository](https://github.com/phergie/phergie-irc-plugin-react-scaffold) for more information on installing and using it.
