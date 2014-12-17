@@ -41,7 +41,7 @@ Status Key:
 | [Acl](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Acl.php) | Done | [phergie/phergie-irc-plugin-react-eventfilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter) |
 | [Ai](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ai.php) | **Open** | |
 | [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
-| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | **Open** | Should use [Http](#http) |
+| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | In Progress | Should use [Http](#http) |
 | [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [phergie/phergie-irc-plugin-react-autojoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
 | [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | Blocked | Needs Serve |
 | [BeerScore](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/BeerScore.php) | **Open** | Should use [Http](#http) |
