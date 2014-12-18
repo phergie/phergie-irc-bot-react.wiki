@@ -1,5 +1,6 @@
 ## Available Plugins
 
+* **[Audioscrobbler](https://github.com/chrismou/phergie-irc-plugin-react-audioscrobbler)** - returns the current or last played song for a user on last.fm or libre.fm
 * **[AutoJoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin)** - automatically joins channels when connecting to servers
 * **[Command](https://github.com/phergie/phergie-irc-plugin-react-command)** - parses custom commands within IRC messages and emits them as events for other plugins to consume
 * **[CommandAlias](https://github.com/phergie/phergie-irc-plugin-react-commandalias)** - enables use of custom aliases for existing bot commands
@@ -41,7 +42,7 @@ Status Key:
 | [Acl](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Acl.php) | Done | [phergie/phergie-irc-plugin-react-eventfilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter) |
 | [Ai](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ai.php) | **Open** | |
 | [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
-| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | In Progress | Should use [Http](#http) |
+| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | In Progress | [chrismou/phergie-irc-plugin-react-audioscrobbler](https://github.com/chrismou/phergie-irc-plugin-react-audioscrobbler) |
 | [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [phergie/phergie-irc-plugin-react-autojoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
 | [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | Blocked | Needs Serve |
 | [BeerScore](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/BeerScore.php) | **Open** | Should use [Http](#http) |
