@@ -6,6 +6,7 @@
 * **[CommandAlias](https://github.com/phergie/phergie-irc-plugin-react-commandalias)** - enables use of custom aliases for existing bot commands
 * **[CommandHelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp)** - provides usage information for available bot commands to users
 * **[Daddy](https://github.com/dstockto/phergie-irc-plugin-react-daddy)** - responds to phrases like "Who's your *?"
+* **[Dice](https://github.com/chrismou/phergie-irc-plugin-react-dice)** - returns the total of a user specified number of dice rolls
 * **[Dns](https://github.com/WyriHaximus/PhergieDns)** - enables other plugins to perform [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) lookups and provides a user command for the same
 * **[EventFilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter)** - limits processing of incoming events by other plugins based on event metadata
 * **[FeedTicker](https://github.com/phergie/phergie-irc-plugin-react-feedticker)** - syndicates data from feed items to channels or users
