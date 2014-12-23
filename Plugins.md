@@ -74,7 +74,7 @@ Status Key:
 | [Message](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Message.php) | Deprecated | [phergie/phergie-irc-plugin-react-command](https://github.com/phergie/phergie-irc-plugin-react-command/) |
 | [NickServ](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/NickServ.php) | Done | [phergie/phergie-irc-plugin-react-nickserv](https://github.com/phergie/phergie-irc-plugin-react-nickserv/) |
 | [Part](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Part.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart/) |
-| [Php](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Php.php) | **Open** | |
+| [Php](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Php.php) | In Progress | |
 | [Ping](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ping.php) | **Open** | |
 | [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | **Open** | |
 | [Pong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Pong.php) | Done | [phergie/phergie-irc-plugin-react-pong](https://github.com/phergie/phergie-irc-plugin-react-pong) |
