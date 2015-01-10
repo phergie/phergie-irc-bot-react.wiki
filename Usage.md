@@ -4,9 +4,8 @@ The recommended method of installation is [through composer](http://getcomposer.
 
 ```JSON
 {
-    "minimum-stability": "dev",
     "require": {
-        "phergie/phergie-irc-bot-react": "dev-master"
+        "phergie/phergie-irc-bot-react": "~1"
     }
 }
 ```
