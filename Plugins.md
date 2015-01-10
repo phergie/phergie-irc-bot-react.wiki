@@ -93,6 +93,7 @@ Status Key:
 | [Tld](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tld.php) | **Open** | |
 | [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | In Progress |  [phergie/phergie-irc-plugin-react-twitter](https://github.com/phergie/phergie-irc-plugin-react-twitter) |
 | [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
+| [UrlShorten](https://github.com/phergie/phergie/tree/master/Phergie/Plugin/Url/Shorten) | In Progress | [pschwisow/phergie-irc-plugin-react-url-shorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
 | [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
 | [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
