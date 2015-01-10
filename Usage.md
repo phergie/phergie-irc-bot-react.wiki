@@ -55,7 +55,7 @@ To install the plugin, open the `composer.json` file created to install the bot 
 {
     "minimum-stability": "dev",
     "require": {
-        "phergie/phergie-irc-bot-react": "dev-master",
+        "phergie/phergie-irc-bot-react": "~1",
         "phergie/phergie-irc-plugin-react-pong": "dev-master"
     }
 }
