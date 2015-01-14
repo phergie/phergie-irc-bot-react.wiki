@@ -23,6 +23,7 @@
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
 * **[Weather](https://github.com/chrismou/phergie-irc-plugin-react-weather)** - perform current weather lookups for a given location
+* **[Wikidata](https://addshore/phergie-irc-plugin-react-wikidata)** - performs lookups on Wikidata
 * **[YouTube](https://github.com/phergie/phergie-irc-plugin-react-youtube)** - responds to [YouTube](https://www.youtube.com) URLs with video information
 
 Edit this page to add yours! :)
