@@ -12,9 +12,8 @@ Alternatively, create a directory containing a `composer.json` file with the con
 
 ```json
 {
-  "minimum-stability": "dev",
   "require": {
-    "phergie/phergie-irc-bot-react": "dev-master"
+    "phergie/phergie-irc-bot-react": "~1"
   }
 }
 ```
