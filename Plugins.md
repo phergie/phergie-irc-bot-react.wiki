@@ -23,6 +23,7 @@
 * **[TextFormatting](https://github.com/chrismou/php-irc-text-formatting)** - a third party library for adding color and styling to your plugin's text output
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
+* **[UrlShorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten)** - provides URL shortening services for Url plugin (and others)
 * **[Weather](https://github.com/chrismou/phergie-irc-plugin-react-weather)** - perform current weather lookups for a given location
 * **[Wikidata](https://addshore/phergie-irc-plugin-react-wikidata)** - performs lookups on Wikidata
 * **[YouTube](https://github.com/phergie/phergie-irc-plugin-react-youtube)** - responds to [YouTube](https://www.youtube.com) URLs with video information
@@ -95,7 +96,7 @@ Status Key:
 | [Tld](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tld.php) | **Open** | |
 | [Twitter](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Twitter.php) | In Progress |  [phergie/phergie-irc-plugin-react-twitter](https://github.com/phergie/phergie-irc-plugin-react-twitter) |
 | [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
-| [UrlShorten](https://github.com/phergie/phergie/tree/master/Phergie/Plugin/Url/Shorten) | In Progress | [pschwisow/phergie-irc-plugin-react-url-shorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten) |
+| [UrlShorten](https://github.com/phergie/phergie/tree/master/Phergie/Plugin/Url/Shorten) | Done | [pschwisow/phergie-irc-plugin-react-url-shorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
 | [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
 | [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
