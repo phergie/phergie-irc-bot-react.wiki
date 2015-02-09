@@ -79,7 +79,7 @@ Status Key:
 | [Part](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Part.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart/) |
 | [Php](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Php.php) | In Progress | [chrismou/phergie-irc-plugin-react-php](https://github.com/chrismou/phergie-irc-plugin-react-php) |
 | [Ping](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ping.php) | **Open** | |
-| [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | **Open** | |
+| [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | In Progress | |
 | [Pong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Pong.php) | Done | [phergie/phergie-irc-plugin-react-pong](https://github.com/phergie/phergie-irc-plugin-react-pong) |
 | [Prioritize](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Prioritize.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php) |
 | [Puppet](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Puppet.php) | Done | [pschwisow/phergie-irc-plugin-react-puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)|
@@ -98,7 +98,7 @@ Status Key:
 | [Url](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Url.php) | In Progress | [wyrihaximus/phergie-url](https://github.com/WyriHaximus/PhergieUrl) |
 | [UrlShorten](https://github.com/phergie/phergie/tree/master/Phergie/Plugin/Url/Shorten) | Done | [pschwisow/phergie-irc-plugin-react-url-shorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
-| [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
+| [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | In Progress | Should use [Http](#http) |
 | [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | Done | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
 | [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
 | [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
