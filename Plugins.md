@@ -17,6 +17,7 @@
 * **[NickServ](https://github.com/phergie/phergie-irc-plugin-react-nickserv)** - authenticates the bot with the NickServ agent
 * **[OpsWorksDeployment](https://github.com/blopboard/phergie-irc-plugin-opsworksdeployment)** - provides deployment commands for [Amazon OpsWorks](http://aws.amazon.com/opsworks/)
 * **[PHP](https://github.com/chrismou/phergie-irc-plugin-react-php)** - performs PHP function lookups
+* **[Pong](https://github.com/chrismou/phergie-irc-plugin-react-pingpong)** - test bot responsiveness
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
 * **[Puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)** - allows a user to effectively speak and act as the bot
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
@@ -79,7 +80,7 @@ Status Key:
 | [Part](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Part.php) | Done | [phergie/phergie-irc-plugin-react-joinpart](https://github.com/phergie/phergie-irc-plugin-react-joinpart/) |
 | [Php](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Php.php) | In Progress | [chrismou/phergie-irc-plugin-react-php](https://github.com/chrismou/phergie-irc-plugin-react-php) |
 | [Ping](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ping.php) | **Open** | |
-| [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | In Progress | |
+| [PingPong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/PingPong.php) | In Progress | [chrismou/phergie-irc-plugin-react-pingpong](https://github.com/chrismou/phergie-irc-plugin-react-pingpong) |
 | [Pong](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Pong.php) | Done | [phergie/phergie-irc-plugin-react-pong](https://github.com/phergie/phergie-irc-plugin-react-pong) |
 | [Prioritize](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Prioritize.php) | Deprecated | Now [supported in core](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php) |
 | [Puppet](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Puppet.php) | Done | [pschwisow/phergie-irc-plugin-react-puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)|
