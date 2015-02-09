@@ -46,7 +46,7 @@ Status Key:
 | [Acl](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Acl.php) | Done | [phergie/phergie-irc-plugin-react-eventfilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter) |
 | [Ai](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ai.php) | **Open** | |
 | [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
-| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | In Progress | [chrismou/phergie-irc-plugin-react-audioscrobbler](https://github.com/chrismou/phergie-irc-plugin-react-audioscrobbler) |
+| [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | Done | [chrismou/phergie-irc-plugin-react-audioscrobbler](https://github.com/chrismou/phergie-irc-plugin-react-audioscrobbler) |
 | [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [phergie/phergie-irc-plugin-react-autojoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
 | [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | Blocked | Needs Serve |
 | [BeerScore](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/BeerScore.php) | **Open** | Should use [Http](#http) |
@@ -60,12 +60,12 @@ Status Key:
 | [Ctcp](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ctcp.php) | **Open** | |
 | [Daddy](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Daddy.php) | Done | [phergie/phergie-irc-plugin-react-daddy](https://github.com/dstockto/phergie-irc-plugin-react-daddy) |
 | [Db](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Db.php) | **Open** | Could stand to be supplemented/replaced by a DBAL |
-| [Dice](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Dice.php) | In Progress | [chrismou/phergie-irc-plugin-react-dice](https://github.com/chrismou/phergie-irc-plugin-react-dice) |
+| [Dice](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Dice.php) | Done | [chrismou/phergie-irc-plugin-react-dice](https://github.com/chrismou/phergie-irc-plugin-react-dice) |
 | [Encoding](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Encoding.php) | **Open** | Should be replaced with a library, third-party if available |
 | [FeedManager](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedManager.php) | **Open** | |
 | [FeedParser](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedParser.php) | Deprecated | Use [existing third-party feed parsing libraries](https://packagist.org/search/?q=feed) instead |
 | [FeedTicker](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/FeedTicker.php) | Done | [phergie/phergie-irc-plugin-react-feedticker](https://github.com/phergie/phergie-irc-plugin-react-feedticker) |
-| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | In Progress | [chrismou/phergie-irc-plugin-react-google](https://github.com/chrismou/phergie-irc-plugin-react-google) |
+| [Google](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Google.php) | Done | [chrismou/phergie-irc-plugin-react-google](https://github.com/chrismou/phergie-irc-plugin-react-google) |
 | [Help](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Help.php) | Done | [phergie/phergie-irc-plugin-react-commandhelp](https://github.com/phergie/phergie-irc-plugin-react-commandhelp/) |
 | <a name="http" />[Http](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Http.php) | Done | [wyrihaximus/phergie-http](https://github.com/WyriHaximus/PhergieHttp/) |
 | [Ideone](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ideone.php) | Blocked | Needs async SOAP client, e.g. [clue/php-soap-react](https://github.com/clue/php-soap-react) |
@@ -99,7 +99,7 @@ Status Key:
 | [UrlShorten](https://github.com/phergie/phergie/tree/master/Phergie/Plugin/Url/Shorten) | Done | [pschwisow/phergie-irc-plugin-react-url-shorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten) |
 | [UserInfo](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/UserInfo.php) | Done | [phergie/phergie-irc-plugin-react-usermode](https://github.com/phergie/phergie-irc-plugin-react-usermode) |
 | [Vend](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Vend.php) | **Open** | Should use [Http](#http) |
-| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
+| [Weather](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Weather.php) | Done | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
 | [Wine](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wine.php) | Blocked | Needs Serve |
 | [Wunderground](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Wunderground.php) | In Progress | [chrismou/phergie-irc-plugin-react-weather](https://github.com/chrismou/phergie-irc-plugin-react-weather) |
 | [YouTube](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Youtube.php) | Done | [phergie/phergie-irc-plugin-react-youtube](https://github.com/phergie/phergie-irc-plugin-react-youtube) |
