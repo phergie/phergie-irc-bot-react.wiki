@@ -17,7 +17,7 @@
 * **[NickServ](https://github.com/phergie/phergie-irc-plugin-react-nickserv)** - authenticates the bot with the NickServ agent
 * **[OpsWorksDeployment](https://github.com/blopboard/phergie-irc-plugin-opsworksdeployment)** - provides deployment commands for [Amazon OpsWorks](http://aws.amazon.com/opsworks/)
 * **[PHP](https://github.com/chrismou/phergie-irc-plugin-react-php)** - performs PHP function lookups
-* **[Pong](https://github.com/chrismou/phergie-irc-plugin-react-pingpong)** - test bot responsiveness
+* **[PingPong](https://github.com/chrismou/phergie-irc-plugin-react-pingpong)** - test bot responsiveness
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
 * **[Puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)** - allows a user to effectively speak and act as the bot
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
