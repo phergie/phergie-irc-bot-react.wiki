@@ -77,7 +77,7 @@ For more plugins to install, check out the [[Plugins|Plugins]] wiki page.
 
 ## Usage
 
-Now that connection information has been added to the configuration file, a plugin has been installed, and that plugin has been enabled in the configuration file, the bot is read to be run. To do this, from the created directory, execute the bot runner with the path to the configuration file.
+Now that connection information has been added to the configuration file, a plugin has been installed, and that plugin has been enabled in the configuration file, the bot is ready to be run. To do this, from the created directory, execute the bot runner with the path to the configuration file.
 
 ```
 ./vendor/bin/phergie path/to/config.php
