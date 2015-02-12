@@ -83,7 +83,7 @@ Now that connection information has been added to the configuration file, a plug
 ./vendor/bin/phergie path/to/config.php
 ```
 
-If a configuration file path is not specifically, the bot runner will check for a file called `config.php` in the current working directory by default.
+If a configuration file path is not specified, the bot runner will check for a file called `config.php` in the current working directory by default.
 
 ## Logging
 
