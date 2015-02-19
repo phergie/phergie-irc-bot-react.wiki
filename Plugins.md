@@ -46,7 +46,7 @@ Status Key:
 | ------- | ------ | ----- |
 | [Acl](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Acl.php) | Done | [phergie/phergie-irc-plugin-react-eventfilter](https://github.com/phergie/phergie-irc-plugin-react-eventfilter) |
 | [Ai](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Ai.php) | **Open** | |
-| [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | **Open** | |
+| [AltNick](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AltNick.php) | In Progress | [pschwisow/phergie-irc-plugin-react-altnick](https://github.com/PSchwisow/phergie-irc-plugin-react-altnick)|
 | [AudioScrobbler](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AudioScrobbler.php) | Done | [chrismou/phergie-irc-plugin-react-audioscrobbler](https://github.com/chrismou/phergie-irc-plugin-react-audioscrobbler) |
 | [AutoJoin](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/AutoJoin.php) | Done | [phergie/phergie-irc-plugin-react-autojoin](https://github.com/phergie/phergie-irc-plugin-react-autojoin) |
 | [Beer](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Beer.php) | Blocked | Needs Serve |
