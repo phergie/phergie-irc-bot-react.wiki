@@ -58,6 +58,8 @@ that event.
 
 #### IRC Events
 
+Plugins can listen for [connection and IRC events](https://github.com/phergie/phergie-irc-client-react#client-events) supported by the underlying client as well as the events shown below.
+
 * **irc.received.each** - occurs when any type of event is received from a server
 * **irc.received.TYPE** - occurs when an event of type `TYPE` (e.g. `privmsg`) is received from a server
 * **irc.sending.all** - occurs after an event has been processed by all plugins, at which point all synchronous responses have been enqueued
