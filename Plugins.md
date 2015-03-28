@@ -22,6 +22,7 @@
 * **[Pong](https://github.com/phergie/phergie-irc-plugin-react-pong)** - responds to server ping events
 * **[Puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)** - allows a user to effectively speak and act as the bot
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
+* **[Seen](https://github.com/renegade334/phergie-irc-plugin-react-seen)** - provides a command to display a user's last channel activity
 * **[TextFormatting](https://github.com/chrismou/php-irc-text-formatting)** - a third party library for adding color and styling to your plugin's text output
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
