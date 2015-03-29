@@ -28,7 +28,7 @@
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
 * **[UrlShorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten)** - provides URL shortening services for Url plugin (and others)
 * **[Weather](https://github.com/chrismou/phergie-irc-plugin-react-weather)** - perform current weather lookups for a given location
-* **[Wikidata](https://addshore/phergie-irc-plugin-react-wikidata)** - performs lookups on Wikidata
+* **[Wikidata](https://github.com/addshore/phergie-irc-plugin-react-wikidata)** - performs lookups on Wikidata
 * **[YouTube](https://github.com/phergie/phergie-irc-plugin-react-youtube)** - responds to [YouTube](https://www.youtube.com) URLs with video information
 
 Edit this page to add yours! :)
