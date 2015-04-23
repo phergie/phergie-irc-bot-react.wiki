@@ -115,3 +115,4 @@ Want a plugin that's not listed above? Suggest it by adding a row to the table b
 | ------- | ----------- | ------------ |
 | BastardOperatorFromHell | Fetches a message from [this URL](http://pages.cs.wisc.edu/~ballard/bofh/bofhserver.pl) on command using the [Http](github.com/WyriHaximus/PhergieHttp) and [Command](github.com/phergie/phergie-irc-plugin-react-command) plugins | @elazar |
 | GitHub Issue Integration | OH in #slimphp: "what we need is hubot so I can type #17 and get that issue url from here" | @PSchwisow |
+| EventMonitor | Monitors what events are emitted and, ideally, what plugins are invoked as a result, to get a sense of how the bot is being used | @elazar |
