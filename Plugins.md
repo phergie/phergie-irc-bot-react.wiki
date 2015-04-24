@@ -26,6 +26,7 @@
 * **[TextFormatting](https://github.com/chrismou/php-irc-text-formatting)** - a third party library for adding color and styling to your plugin's text output
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
+* **[Url](https://github.com/WyriHaximus/PhergieUrl)** - scans for and provides information about URLs
 * **[UrlShorten](https://github.com/PSchwisow/phergie-irc-plugin-react-url-shorten)** - provides URL shortening services for Url plugin (and others)
 * **[Weather](https://github.com/chrismou/phergie-irc-plugin-react-weather)** - perform current weather lookups for a given location
 * **[Wikidata](https://github.com/addshore/phergie-irc-plugin-react-wikidata)** - performs lookups on Wikidata
