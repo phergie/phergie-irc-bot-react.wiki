@@ -188,7 +188,7 @@ The bot is represented by the [`Bot`](https://github.com/phergie/phergie-irc-bot
 * `'client'` - an object that implements [`ClientInterface`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/ClientInterface.php) and is used for low-level IRC client-server interactions and emission of custom events, e.g. [`Client`](https://github.com/phergie/phergie-irc-client-react/blob/master/src/Client.php)
 * `'parser'` - an object that implements [`ParserInterface`](https://github.com/phergie/phergie-irc-parser/blob/master/src/ParserInterface.php) and is used to parse data from streams of IRC interactions, e.g. [`Parser`](https://github.com/phergie/phergie-irc-parser/blob/master/src/Parser.php)
 * `'converter'` - an object that implements [`ParserConverterInterface`](https://github.com/phergie/phergie-irc-event/blob/master/src/EventInterface.php) and is used to convert parsed IRC interaction data into event objects, e.g. [`ParserConverter`](https://github.com/phergie/phergie-irc-event/blob/master/src/ParserConverter.php)
-* `'eventQueue'` - an object that implements [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php) and is used to queue and send events to IRC servers, e.g. [`EventQueue`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php)
+* `'eventQueueFactory'` - an object that implements [`EventQueueFactoryInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueFactoryInterface.php) and is used to obtain connection-specific objects that implement [`EventQueueInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueInterface.php) -- such as [`EventQueue`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueue.php) -- for sending events to IRC servers, e.g. [`EventQueueFactory`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventQueueFactory.php)
 
 Here's an example configuration file that implements overrides of these dependencies:
 
@@ -203,7 +203,7 @@ return array(
   'client' => new My\Client,
   'parser' => new My\Parser,
   'converter' => new My\Converter,
-  'eventQueue' => new My\EventQueue
+  'eventQueueFactory' => new My\EventQueueFactory
 );
 ```
 
