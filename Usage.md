@@ -18,7 +18,7 @@ A Phergie installation needs a minimum of two things to be particularly useful: 
 
 ### Connections
 
-Connecting to an IRC server requires at minimum the hostname of the server and a nickname, username, and real name for the bot on that server. Connections are represented by instances of classes that implement [`ConnectionInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/ConnectionInterface.php) such as [`Connection`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/Connection.php), which handily supports configuration via its constructor.
+Connecting to an IRC server requires at minimum the hostname of the server and a nickname, username, and real name for the bot on that server. Connections are represented by instances of classes that implement [`ConnectionInterface`](https://github.com/phergie/phergie-irc-connection/blob/master/src/ConnectionInterface.php) such as [`Connection`](https://github.com/phergie/phergie-irc-connection/blob/master/src/Connection.php), which handily supports configuration via its constructor.
 
 Within the array returned by the Phergie configuration file, there must be a `'connections'` key that references an array of one or more connection instances.
 
