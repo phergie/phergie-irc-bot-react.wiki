@@ -1,3 +1,19 @@
+* [[Developing Plugins|Development#developing-plugins]]
+  * [[Why Plugins?|Development#why-plugins]]
+  * [[What You Need|Development#what-you-need]]
+  * [[Plugins Defined|Development#plugins-defined]]
+  * [[Supported Events|Development#supported-events]]
+  * [[Responding to Events|Development#responding-to-events]]
+  * [[Asynchronous and Timed Events|Development#asynchronous-and-timed-events]]
+  * [[Custom Events|Development#custom-events]]
+  * [[Logging|Development#logging]]
+  * [[Installation|Development#installation]]
+* [[Bot Customization|Development#bot-customization]]
+  * [[Dependencies|Development#dependencies]]
+  * [[Plugin Processors|Development#plugin-processors]]
+* [[Core Development|Development#core-development]]
+  * [[Running Tests|Development#running-tests]]
+
 ## Developing Plugins
 
 ### Why Plugins?
