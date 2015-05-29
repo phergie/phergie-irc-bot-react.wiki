@@ -171,6 +171,59 @@ class Plugin implements PluginInterface, LoopAwareInterface
 }
 ```
 
+Sending events to a server requires access to an event queue for the connection to that server (i.e. each connection has its own event queue). To do this, plugins must first access the object for the connection, then use that together with the event queue factory to access that connection's event queue object. Here's an example of a plugin that does this:
+
+```php
+use Phergie\Irc\Client\React\LoopAwareInterface;
+use Phergie\Irc\ConnectionInterface;
+use Phergie\Irc\Bot\React\AbstractPlugin;
+use React\EventLoop\LoopInterface;
+use React\EventLoop\Timer\TimerInterface;
+
+class Plugin extends AbstractPlugin implements LoopAwareInterface
+{
+    // Getting connection objects:
+
+    protected $connections;
+  
+    public function getSubscribedEvents()
+    {
+        return [
+            'connect.after.each' => 'addConnection',
+        ];
+    }
+  
+    public function addConnection(ConnectionInterface $connection)
+    {
+        $this->getConnections()->attach($connection);
+    }
+
+    public function getConnections()
+    {
+        if (!$this->connections) {
+            $this->connections = new \SplObjectStorage;
+        }
+        return $this->connections;
+    }
+
+    // Setting up the asynchronous callback that uses the event queue:
+
+    public function setLoop(LoopInterface $loop)
+    {
+        $loop->addPeriodicTimer(30, array($this, 'myTimerCallback'));
+    }
+
+    public function myTimerCallback(TimerInterface $timer)
+    {
+        $factory = $this->getEventQueueFactory();
+        foreach ($this->getConnections() as $connection) {
+            $queue = $factory->getEventQueue($connection);
+            // Use the queue to do whatever you like
+        }
+    }
+}
+```
+
 ### Custom Events
 
 In addition to the core supported events that plugins can send and receive, they can also communicate with each other by sending and receiving custom events. To do this, they must implement [`EventEmitterAwareInterface`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/EventEmitterAwareInterface.php). Though this is relatively trivial to do, as the interface only contains a single `setEventEmitter()` method, a shortcut to doing so is to extend [`AbstractPlugin`](https://github.com/phergie/phergie-irc-bot-react/blob/master/src/AbstractPlugin.php), which provides an implementation of the interface.
