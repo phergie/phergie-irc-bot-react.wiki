@@ -171,7 +171,7 @@ class Plugin implements PluginInterface, LoopAwareInterface
 }
 ```
 
-Sending events to a server requires access to an event queue for the connection to that server (i.e. each connection has its own event queue). To do this, plugins must first access the object for the connection, then use that together with the event queue factory to access that connection's event queue object. Here's an example of a plugin that does this:
+Sending events to a server requires access to an event queue for the connection to that server (i.e. each connection has its own event queue). To do this, plugins must first access the connection object, then use that together with the event queue factory to access that connection's event queue object. Here's an example of a plugin that does this:
 
 ```php
 use Phergie\Irc\Client\React\LoopAwareInterface;
