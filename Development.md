@@ -295,6 +295,7 @@ To run the phergie-irc-bot-react unit test suite:
 ```
 curl -s https://getcomposer.org/installer | php
 php composer.phar install
+php composer.phar require phpunit/phpunit
 cd tests
 ../vendor/bin/phpunit
 ```
