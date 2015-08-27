@@ -25,6 +25,7 @@
 * **[Puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)** - allows a user to effectively speak and act as the bot
 * **[Quit](https://github.com/phergie/phergie-irc-plugin-react-quit)** - provides a command to instruct the bot to teminate a connection
 * **[Seen](https://github.com/renegade334/phergie-irc-plugin-react-seen)** - provides a command to display a user's last channel activity
+* **[Tell](https://github.com/enebe-nb/phergie-irc-plugin-react-tell)** - send messages to users next time they are seen
 * **[TextFormatting](https://github.com/chrismou/php-irc-text-formatting)** - a third party library for adding color and styling to your plugin's text output
 * **[TheFuckingWeather](https://github.com/phergie/phergie-irc-plugin-react-thefuckingweather)** - provides a command to retrieve weather information from [thefuckingweather.com](http://thefuckingweather.com)
 * **[UserMode](https://github.com/phergie/phergie-irc-plugin-react-usermode)** - tracks channel-specific user modes and makes them accessible to other plugins
@@ -91,7 +92,7 @@ Status Key:
 | [Puppet](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Puppet.php) | Done | [pschwisow/phergie-irc-plugin-react-puppet](https://github.com/PSchwisow/phergie-irc-plugin-react-puppet)|
 | [Quit](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Quit.php) | Done | [phergie/phergie-irc-plugin-react-quit](https://github.com/phergie/phergie-irc-plugin-react-quit) |
 | [Reload](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Reload.php) | Deprecated | |
-| [Remind](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Remind.php) | **Open** | |
+| [Remind](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Remind.php) | Done | [enebe-nb/phergie-irc-plugin-react-tell](https://github.com/enebe-nb/phergie-irc-plugin-react-tell) |
 | [Serve](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Serve.php) | **Open** | |
 | [SpellCheck](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/SpellCheck.php) | **Open** | |
 | [Tea](https://github.com/phergie/phergie/blob/master/Phergie/Plugin/Tea.php) | Blocked | Needs Serve |
